@@ -12,7 +12,7 @@ export default function About() {
                 <strong>About Me</strong>
             </div>
             <div className={styles.body}>
-                As a fourth-year <strong>Computer Science</strong> student at Toronto Metropolitan University, I find great satisfaction in working with technology to solve complex challenges. My academic journey includes consistent Dean's List recognition and a 4.15/4.33 CGPA, maintained while balancing coursework with co-op terms.<br /><br />
+                As a fourth-year <strong>Computer Science</strong> student at Toronto Metropolitan University, I find great satisfaction in working with technology to solve complex challenges. My academic journey includes consistent Dean's List recognition and a 4.12/4.33 CGPA, maintained while balancing coursework with co-op terms.<br /><br />
 
                 I've applied my skills professionally through a 16-month Software Developer internship at YuJa, building full-stack features for a platform used by 200+ institutions, and through my own projects, which you can explore below or on my GitHub{" "}
                 <span className={styles.iconTrail}><SocialLink href={SOCIAL_LINKS.GITHUB} Icon={GithubLogo} alt="GitHub Logo" size={20} opensNewTab />.</span>
